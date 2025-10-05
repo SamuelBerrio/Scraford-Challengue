@@ -1,0 +1,16 @@
+dependencies {
+    implementation project(':model')
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+    implementation 'org.reactivecommons.utils:object-mapper:0.1.0'
+
+    // MapStruct
+    implementation 'org.mapstruct:mapstruct:1.5.5.Final'
+    annotationProcessor 'org.mapstruct:mapstruct-processor:1.5.5.Final'
+    annotationProcessor 'org.projectlombok:lombok-mapstruct-binding:0.2.0'
+
+    // H2 Database para desarrollo
+    runtimeOnly 'com.h2database:h2'
+
+    // PostgreSQL para Docker
+    runtimeOnly 'org.postgresql:postgresql'
+}
